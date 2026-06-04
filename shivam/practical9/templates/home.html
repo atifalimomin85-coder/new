@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home Page</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Welcome To My Flask Home Page</h1>
+
+    <p>This home page is created using Flask.</p>
+
+    <img src="{{ url_for('static', filename='Home.png') }}"
+         alt="Home Image">
+
+    <br><br>
+
+    <a href="/register">
+        <button>Get Started</button>
+    </a>
+</div>
+
+</body>
+</html>

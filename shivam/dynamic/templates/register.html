@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <div class="logo">
+            SmartEdu
+        </div>
+
+        <ul>
+            <li><a href="/">Dashboard</a></li>
+            <li><a href="/register">Register Student</a></li>
+            <li><a href="/login">Login</a></li>
+        </ul>
+
+    </div>
+
+    <div class="main">
+
+        <div class="form-box">
+
+            <h2>Create Account</h2>
+
+            <form method="POST">
+
+                <input
+                    type="text"
+                    name="name"
+                    placeholder="Full Name"
+                    required>
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Email Address"
+                    required>
+
+                <input
+                    type="password"
+                    name="password"
+                    placeholder="Password"
+                    required>
+
+                <select name="role" required>
+                    <option value="">Select Role</option>
+                    <option value="Student">Student</option>
+                    <option value="Teacher">Teacher / Administrator</option>
+                </select>
+
+                <input
+                    type="text"
+                    name="roll_no"
+                    placeholder="Roll Number">
+
+                <select name="course" required>
+                    <option value="">Select Course</option>
+                    <option value="Computer Science">Computer Science</option>
+                    <option value="AI & Data Science">AI & Data Science</option>
+                    <option value="Mechanical Engineering">Mechanical Engineering</option>
+                    <option value="Civil Engineering">Civil Engineering</option>
+                    <option value="Electronics Engineering">Electronics Engineering</option>
+                </select>
+
+                <button type="submit" class="btn">
+                    Register Account
+                </button>
+
+            </form>
+
+            <br>
+
+            <p style="text-align:center;">
+                Already have an account?
+                <a href="/login">Login here</a>
+            </p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
